@@ -97,7 +97,7 @@
   },
   "mandatory_escalation_count": 12,
   "provenance": {
-    "produced_utc": "2026-08-13T01:42:16.536378+00:00",
+    "produced_utc": "2026-12-04T19:57:46.574416+00:00",
     "tier": "A",
     "model_id": "n/a - Tier A makes no model calls",
     "temperature": "n/a - no sampling",
